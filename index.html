@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Listen live to MPT8790 RADIO. Music and entertainment online.">
+  <title>MPT8790 RADIO | Listen Live</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <header class="navbar">
+    <a href="#home" class="brand"><span class="brand-icon">♫</span>MPT8790 <b>RADIO</b></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#listen">Listen Live</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="live-badge"><span class="live-dot"></span> LIVE NOW</div>
+      <h1>Your Music.<br><span>Your Radio.</span></h1>
+      <p class="hero-text">Welcome to MPT8790 RADIO. Enjoy music and entertainment wherever you are.</p>
+      <a href="#listen" class="listen-button"><span>▶</span> LISTEN LIVE</a>
+    </section>
+
+    <section id="listen" class="player-section">
+      <div class="radio-card">
+        <div class="album-art">
+          <div class="record"><div class="record-center"></div></div>
+          <div class="music-note">♫</div>
+        </div>
+
+        <p class="small-title">NOW PLAYING</p>
+        <h2>MPT8790 RADIO</h2>
+        <p class="status"><span class="status-dot"></span> Online • Live Stream</p>
+
+        <div class="player-controls">
+          <button id="playButton" class="play-button" aria-label="Play radio">▶</button>
+          <button id="stopButton" class="stop-button" aria-label="Stop radio">■</button>
+        </div>
+
+        <div class="volume-control">
+          <span>🔊</span>
+          <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.8">
+        </div>
+
+        <p id="playerMessage" class="player-message">Press play to start listening</p>
+
+        <audio id="radioPlayer" preload="none">
+          <source src="https://volticast.com/r/mpt" type="audio/mpeg">
+        </audio>
+
+        <a href="https://volticast.com/r/mpt" target="_blank" rel="noopener noreferrer" class="backup-link">
+          Open MPT8790 RADIO Player ↗
+        </a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card"><div class="feature-icon">🎵</div><h3>Great Music</h3><p>Enjoy your favorite music anytime, anywhere.</p></div>
+      <div class="feature-card"><div class="feature-icon">📻</div><h3>Live Radio</h3><p>Listen to MPT8790 RADIO online.</p></div>
+      <div class="feature-card"><div class="feature-icon">🌍</div><h3>Listen Anywhere</h3><p>Your radio station is available wherever you go.</p></div>
+    </section>
+
+    <section id="about" class="about">
+      <p class="section-label">ABOUT US</p>
+      <h2>Welcome to MPT8790 RADIO</h2>
+      <p>MPT8790 RADIO brings music and entertainment directly to your device. Listen online and stay connected to the sounds you love.</p>
+      <p>Tune in, relax and enjoy the music.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">♫ MPT8790 RADIO</div>
+    <p>Music • Entertainment • Live Radio</p>
+    <p class="copyright">© <span id="year"></span> MPT8790 RADIO. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
